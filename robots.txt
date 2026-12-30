@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://psychofer-krd.github.io/sitemap.xml
